@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Local tooling (not part of the website)
+.claude/
+
+# Hidden draft page with sample posts — keep local until real posts exist
+extra.html
+extra-ja.html
